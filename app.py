@@ -14,7 +14,7 @@ st.set_page_config(
 # Load trained model
 @st.cache_resource
 def load_model():
-    return joblib.load("model/sales_model.pkl")
+    return joblib.load("Model/sales_model.pkl")
 
 model = load_model()
 
