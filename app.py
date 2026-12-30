@@ -21,7 +21,7 @@ model = load_model()
 # Load dataset
 @st.cache_data
 def load_data():
-    return pd.read_csv("dataset/coffee_sales.csv")
+    return pd.read_csv("Dataset/coffee_sales.csv")
 
 df = load_data()
 
